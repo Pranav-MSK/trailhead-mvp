@@ -32,7 +32,7 @@ Trailhead MVP solves this by offering a simple, structured, and trackable way to
 ---
 
 ## 📂 Project Structure
-
+```bash
 trailhead-mvp/
 │── frontend/ # HTML/CSS files
 │ └── index.html
@@ -41,7 +41,7 @@ trailhead-mvp/
 │── requirements.txt # Python dependencies
 │── .gitignore
 │── README.md
-
+```
 
 ---
 
